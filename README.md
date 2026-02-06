@@ -1,4 +1,6 @@
-## Hi there 👋
+<a href="https://github.com/devxb/gitanimals">
+  <img src="https://render.gitanimals.org/lines/lusnue?pet-id=807528304061545387&contribution-view=false" width="1000" height="120"/>
+</a>
 
 <!--
 **lusnue/lusnue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
